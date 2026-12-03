@@ -1,26 +1,25 @@
-# 🎰 Virtual Casino
+# 🎰 Casino Virtual
 
-European roulette web app with user accounts and **virtual money only**. Academic project.
+Aplicación web de ruleta europea con cuentas de usuario y **dinero 100% ficticio**. Proyecto académico.
 
-**[Live demo](https://casino-virtual-e4jo.onrender.com)** (the first load may take a while)
+**[Ver demo](https://casino-virtual-e4jo.onrender.com)** (la primera carga puede demorar)
 
-> The app interface is in Spanish.
-> This is a demo: please **don't enter real personal data** (name, RUT, email or passwords you use elsewhere).
+> Es una demo: por favor **no ingreses datos personales reales** (nombre, RUT, correo ni contraseñas que uses en otros sitios).
 
-## Features
+## Funcionalidades
 
-- Sign up and login with JWT and hashed passwords
-- European roulette (0-36): number, color, even/odd, high/low, dozen and column bets
-- Virtual deposits and withdrawals
-- Balance and transaction history
+- Registro e inicio de sesión con JWT y contraseñas hasheadas
+- Ruleta europea (0-36): apuestas por número, color, par/impar, bajo/alto, docena y columna
+- Depósitos y retiros virtuales
+- Saldo e historial de transacciones
 
-## Tech stack
+## Tecnologías
 
-Node.js · Express · MongoDB (Mongoose) · Handlebars · HTML, CSS and JavaScript
+Node.js · Express · MongoDB (Mongoose) · Handlebars · HTML, CSS y JavaScript
 
-## Run it locally
+## Ejecutar localmente
 
-You need Node.js and a MongoDB database (for example, a free MongoDB Atlas cluster).
+Necesitas Node.js y una base de datos MongoDB (por ejemplo, un cluster gratuito de MongoDB Atlas).
 
 ```bash
 git clone https://github.com/Chrisp-20/ProyectoWeb.git
@@ -28,18 +27,18 @@ cd ProyectoWeb/Backend
 npm install
 ```
 
-Create a `.env` file inside `Backend/`:
+Crea un archivo `.env` dentro de `Backend/`:
 
 ```env
-MONGODB_URI=your_connection_string
-JWT_SECRET=a_long_random_string
+MONGODB_URI=tu_cadena_de_conexion
+JWT_SECRET=una_cadena_larga_y_aleatoria
 PORT=3000
 ```
 
-Start the server:
+Inicia el servidor:
 
 ```bash
 node index.js
 ```
 
-Then open http://localhost:3000
+Luego abre http://localhost:3000
